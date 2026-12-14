@@ -50,5 +50,8 @@
     "build": "npm run lint && npm run rollup",
     "lint": "eslint src/*.ts",
     "rollup": "rollup -c"
+  },
+  "resolutions": {
+    "minimist": "^1.2.8"
   }
 }
