@@ -22,7 +22,7 @@
     "yaml": "^1.10.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.10.5",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-proposal-class-properties": "^7.10.4",
     "@babel/plugin-proposal-decorators": "^7.10.5",
     "@rollup/plugin-json": "^4.1.0",
