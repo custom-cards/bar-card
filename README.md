@@ -1,6 +1,17 @@
 ![Project Maintenance](https://img.shields.io/maintenance/no/2020)
+[![Open your Home Assistant instance and add this repository to HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rockbaer2007&repository=bar-card&category=plugin)
 
 # bar-card
+
+This repository is a fork of [spacerokk/bar-card](https://github.com/spacerokk/bar-card), which is based on [custom-cards/bar-card](https://github.com/custom-cards/bar-card).
+
+## HACS installation
+
+1. Open HACS in Home Assistant.
+2. Open the three-dot menu and choose "Custom repositories".
+3. Add `https://github.com/rockbaer2007/bar-card`.
+4. Select repository type "Dashboard".
+5. Install "Bar Card".
 
 ## [Examples](#examples-1)
 
@@ -35,8 +46,8 @@
 | height | string | 40px | Defines the height of the bar.
 | icon | string | icon | Defines the icon to be displayed.
 | limit_value | boolean | false | Limits value displayed to `min` and `max` value.
-| max | number | 100 | Defines maximum value of the bar.
-| min | number | 0 | Defines minimum value of the bar.
+| max | number or string | 100 | Defines maximum value of the bar using a number or an entity.
+| min | number or string | 0 | Defines minimum value of the bar using a number or an entity.
 | name | string | none | Defines custom entity name.
 | positions | object | none | Defines the positions of the card elements. See [Positions Options](#positions-options).
 | severity | object | none | A list of severity values. See [Severity Options](#severity-options).
