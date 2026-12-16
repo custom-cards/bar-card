@@ -46,6 +46,7 @@
     "rollup": "rollup -c"
   },
   "resolutions": {
-    "minimist": "^1.2.8"
+    "minimist": "^1.2.8",
+    "serialize-javascript": "7.1.3"
   }
 }
