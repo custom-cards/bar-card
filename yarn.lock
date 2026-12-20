@@ -211,22 +211,22 @@
     smob "^1.0.0"
     terser "^5.17.4"
 
-"@rollup/plugin-typescript@^12.1.4":
-  version "12.3.0"
-  resolved "https://registry.npmjs.org/@rollup/plugin-typescript/-/plugin-typescript-12.3.0.tgz"
-  integrity sha512-7DP0/p7y3t67+NabT9f8oTBFE6gGkto4SA6Np2oudYmZE/m1dt8RB0SjL1msMxFpLo631qjRCcBlAbq1ml/Big==
+"@rollup/plugin-typescript@^12.4.0":
+  version "12.4.0"
+  resolved "https://registry.yarnpkg.com/@rollup/plugin-typescript/-/plugin-typescript-12.4.0.tgz#feec8759e80f90fcbbb49cf34a5a6d73af985e83"
+  integrity sha512-uoPHN8pMUiscraTNDqgGujU4UI5jmmhz9h1GLwJO0OasHBpYInFr0gann+lkCxnna15Ow2kKhxygkEThpJ1DRw==
   dependencies:
-    "@rollup/pluginutils" "^5.1.0"
+    "@rollup/pluginutils" "^5.6.0"
     resolve "^1.22.1"
 
-"@rollup/pluginutils@^5.0.1", "@rollup/pluginutils@^5.1.0":
-  version "5.4.0"
-  resolved "https://registry.npmjs.org/@rollup/pluginutils/-/pluginutils-5.4.0.tgz"
-  integrity sha512-MfPp06CjRLfXQ3wY0R8vJDYBy/MvVcc9OulEfR0B8Iv9ko+GCNaRZ+EpJYFl27LhKsZK0o420sYCRHCjfCgeUg==
+"@rollup/pluginutils@^5.0.1", "@rollup/pluginutils@^5.1.0", "@rollup/pluginutils@^5.6.0":
+  version "5.6.1"
+  resolved "https://registry.yarnpkg.com/@rollup/pluginutils/-/pluginutils-5.6.1.tgz#d15d666ec9e774a9557e4d19adbc9e2cdaf57a4a"
+  integrity sha512-UlITTvTz384lAedpWucinI8jncqZ8tTf4CqupMVwu5NAoLYkugx4qQuw6WhST2gYKjg5UKiklmg32imWF2bX8Q==
   dependencies:
     "@types/estree" "^1.0.0"
     estree-walker "^2.0.2"
-    picomatch "^4.0.2"
+    picomatch "^4.0.4"
 
 "@rollup/rollup-android-arm-eabi@4.62.2":
   version "4.62.2"
