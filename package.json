@@ -29,6 +29,7 @@
     "@types/lodash": "^4.14.158",
     "@typescript-eslint/eslint-plugin": "^8.38.0",
     "@typescript-eslint/parser": "^8.38.0",
+    "concurrently": "^8.2.2",
     "esbuild": "^0.25.0",
     "eslint": "^9.32.0",
     "eslint-config-prettier": "^10.1.8",
@@ -40,7 +41,7 @@
     "typescript": "^6.0.3"
   },
   "scripts": {
-    "start": "rollup -c --watch",
+    "start": "concurrently -n types,rollup \"tsc --noEmit --watch --preserveWatchOutput\" \"rollup -c --watch\"",
     "build": "npm run typecheck && npm run rollup",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src",
