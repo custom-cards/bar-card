@@ -322,12 +322,14 @@ export class BarCard extends LitElement {
         }
 
         // Set indicator and animation state based on value change.
+        // States are strings, so compare numbers by value: "10" is above "9" and "-4" is below "-3".
+        const currentValue = isNaN(Number(entityState)) ? entityState : Number(entityState);
         let indicatorText = '';
-        if (entityState > this._stateArray[index]) {
+        if (currentValue > this._stateArray[index]) {
           indicatorText = '▲';
           if (config.direction == 'up') this._animationState[index] = 'animation-increase-vertical';
           else this._animationState[index] = 'animation-increase';
-        } else if (entityState < this._stateArray[index]) {
+        } else if (currentValue < this._stateArray[index]) {
           indicatorText = '▼';
           if (config.direction == 'up') this._animationState[index] = 'animation-decrease-vertical';
           else this._animationState[index] = 'animation-decrease';
